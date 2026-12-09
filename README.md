@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/misha366/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/misha366/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0794-valid-tic-tac-toe-state](https://github.com/misha366/leetcode-solutions/tree/master/0794-valid-tic-tac-toe-state) |
+| [1052-grumpy-bookstore-owner](https://github.com/misha366/leetcode-solutions/tree/master/1052-grumpy-bookstore-owner) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/misha366/leetcode-solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1472-design-browser-history](https://github.com/misha366/leetcode-solutions/tree/master/1472-design-browser-history) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/misha366/leetcode-solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/misha366/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
+| [1052-grumpy-bookstore-owner](https://github.com/misha366/leetcode-solutions/tree/master/1052-grumpy-bookstore-owner) |
 ## String
 |  |
 | ------- |
