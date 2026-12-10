@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/misha366/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0794-valid-tic-tac-toe-state](https://github.com/misha366/leetcode-solutions/tree/master/0794-valid-tic-tac-toe-state) |
 | [1052-grumpy-bookstore-owner](https://github.com/misha366/leetcode-solutions/tree/master/1052-grumpy-bookstore-owner) |
+| [1053-previous-permutation-with-one-swap](https://github.com/misha366/leetcode-solutions/tree/master/1053-previous-permutation-with-one-swap) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/misha366/leetcode-solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1472-design-browser-history](https://github.com/misha366/leetcode-solutions/tree/master/1472-design-browser-history) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/misha366/leetcode-solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1053-previous-permutation-with-one-swap](https://github.com/misha366/leetcode-solutions/tree/master/1053-previous-permutation-with-one-swap) |
 | [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/misha366/leetcode-solutions/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
 ## Number Theory
