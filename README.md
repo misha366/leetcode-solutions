@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/misha366/leetcode-solutions/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/misha366/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/misha366/leetcode-solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/misha366/leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -90,10 +91,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1053-previous-permutation-with-one-swap](https://github.com/misha366/leetcode-solutions/tree/master/1053-previous-permutation-with-one-swap) |
 | [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/misha366/leetcode-solutions/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/misha366/leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Number Theory
 |  |
 | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/misha366/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/misha366/leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Matrix
 |  |
 | ------- |
