@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/misha366/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/misha366/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0593-valid-square](https://github.com/misha366/leetcode-solutions/tree/master/0593-valid-square) |
 | [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/misha366/leetcode-solutions/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/misha366/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/misha366/leetcode-solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
@@ -146,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
+## Geometry
+|  |
+| ------- |
+| [0593-valid-square](https://github.com/misha366/leetcode-solutions/tree/master/0593-valid-square) |
 <!---LeetCode Topics End-->
