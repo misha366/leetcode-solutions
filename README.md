@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/misha366/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/misha366/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0794-valid-tic-tac-toe-state](https://github.com/misha366/leetcode-solutions/tree/master/0794-valid-tic-tac-toe-state) |
+| [0969-pancake-sorting](https://github.com/misha366/leetcode-solutions/tree/master/0969-pancake-sorting) |
 | [1052-grumpy-bookstore-owner](https://github.com/misha366/leetcode-solutions/tree/master/1052-grumpy-bookstore-owner) |
 | [1053-previous-permutation-with-one-swap](https://github.com/misha366/leetcode-solutions/tree/master/1053-previous-permutation-with-one-swap) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/misha366/leetcode-solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0969-pancake-sorting](https://github.com/misha366/leetcode-solutions/tree/master/0969-pancake-sorting) |
 | [1053-previous-permutation-with-one-swap](https://github.com/misha366/leetcode-solutions/tree/master/1053-previous-permutation-with-one-swap) |
 | [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/misha366/leetcode-solutions/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/misha366/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/misha366/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/misha366/leetcode-solutions/tree/master/0027-remove-element) |
+| [0969-pancake-sorting](https://github.com/misha366/leetcode-solutions/tree/master/0969-pancake-sorting) |
 ## Sliding Window
 |  |
 | ------- |
@@ -153,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0593-valid-square](https://github.com/misha366/leetcode-solutions/tree/master/0593-valid-square) |
+## Sorting
+|  |
+| ------- |
+| [0969-pancake-sorting](https://github.com/misha366/leetcode-solutions/tree/master/0969-pancake-sorting) |
 <!---LeetCode Topics End-->
