@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/misha366/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/misha366/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0593-valid-square](https://github.com/misha366/leetcode-solutions/tree/master/0593-valid-square) |
+| [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/misha366/leetcode-solutions/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/misha366/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2652-sum-multiples](https://github.com/misha366/leetcode-solutions/tree/master/2652-sum-multiples) |
 | [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/misha366/leetcode-solutions/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
@@ -165,5 +166,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/misha366/leetcode-solutions/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
 | [3453-separate-squares-i](https://github.com/misha366/leetcode-solutions/tree/master/3453-separate-squares-i) |
 <!---LeetCode Topics End-->
