@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2180-count-integers-with-even-digit-sum](https://github.com/misha366/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2652-sum-multiples](https://github.com/misha366/leetcode-solutions/tree/master/2652-sum-multiples) |
 | [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/misha366/leetcode-solutions/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
+| [2928-distribute-candies-among-children-i](https://github.com/misha366/leetcode-solutions/tree/master/2928-distribute-candies-among-children-i) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/misha366/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/misha366/leetcode-solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/misha366/leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
@@ -192,4 +193,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/misha366/leetcode-solutions/tree/master/0406-queue-reconstruction-by-height) |
+## Combinatorics
+|  |
+| ------- |
+| [2928-distribute-candies-among-children-i](https://github.com/misha366/leetcode-solutions/tree/master/2928-distribute-candies-among-children-i) |
+## Enumeration
+|  |
+| ------- |
+| [2928-distribute-candies-among-children-i](https://github.com/misha366/leetcode-solutions/tree/master/2928-distribute-candies-among-children-i) |
 <!---LeetCode Topics End-->
