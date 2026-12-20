@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/misha366/leetcode-solutions/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/misha366/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3453-separate-squares-i](https://github.com/misha366/leetcode-solutions/tree/master/3453-separate-squares-i) |
+| [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
 | [3978-unique-middle-element](https://github.com/misha366/leetcode-solutions/tree/master/3978-unique-middle-element) |
 | [4035-maximum-valid-split-positions-i](https://github.com/misha366/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/misha366/leetcode-solutions/tree/master/0001-two-sum) |
 | [2384-largest-palindromic-number](https://github.com/misha366/leetcode-solutions/tree/master/2384-largest-palindromic-number) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/misha366/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
 ## Stack
 |  |
 | ------- |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/misha366/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/misha366/leetcode-solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
 ## Simulation
 |  |
 | ------- |
@@ -68,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/misha366/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0707-design-linked-list](https://github.com/misha366/leetcode-solutions/tree/master/0707-design-linked-list) |
 | [1472-design-browser-history](https://github.com/misha366/leetcode-solutions/tree/master/1472-design-browser-history) |
+| [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
 ## Linked List
 |  |
 | ------- |
@@ -191,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/misha366/leetcode-solutions/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
 | [3453-separate-squares-i](https://github.com/misha366/leetcode-solutions/tree/master/3453-separate-squares-i) |
+| [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -217,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2462-total-cost-to-hire-k-workers](https://github.com/misha366/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
+## Ordered Set
+|  |
+| ------- |
+| [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
 <!---LeetCode Topics End-->
