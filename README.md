@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3453-separate-squares-i](https://github.com/misha366/leetcode-solutions/tree/master/3453-separate-squares-i) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
 | [3978-unique-middle-element](https://github.com/misha366/leetcode-solutions/tree/master/3978-unique-middle-element) |
+| [4035-maximum-valid-split-positions-i](https://github.com/misha366/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2928-distribute-candies-among-children-i](https://github.com/misha366/leetcode-solutions/tree/master/2928-distribute-candies-among-children-i) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/misha366/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/misha366/leetcode-solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [4035-maximum-valid-split-positions-i](https://github.com/misha366/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
 | [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/misha366/leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Dynamic Programming
 |  |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/misha366/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [4035-maximum-valid-split-positions-i](https://github.com/misha366/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
 | [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/misha366/leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Matrix
 |  |
@@ -209,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2928-distribute-candies-among-children-i](https://github.com/misha366/leetcode-solutions/tree/master/2928-distribute-candies-among-children-i) |
+| [4035-maximum-valid-split-positions-i](https://github.com/misha366/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
