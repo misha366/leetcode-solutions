@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2236-root-equals-sum-of-children](https://github.com/misha366/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2236-root-equals-sum-of-children](https://github.com/misha366/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## DP on Trees
 |  |
 | ------- |
