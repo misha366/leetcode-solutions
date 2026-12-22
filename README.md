@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/misha366/leetcode-solutions/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/misha366/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3453-separate-squares-i](https://github.com/misha366/leetcode-solutions/tree/master/3453-separate-squares-i) |
+| [3483-unique-3-digit-even-numbers](https://github.com/misha366/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
 | [3978-unique-middle-element](https://github.com/misha366/leetcode-solutions/tree/master/3978-unique-middle-element) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/misha366/leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2384-largest-palindromic-number](https://github.com/misha366/leetcode-solutions/tree/master/2384-largest-palindromic-number) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/misha366/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3483-unique-3-digit-even-numbers](https://github.com/misha366/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
 ## Stack
 |  |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/misha366/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/misha366/leetcode-solutions/tree/master/0206-reverse-linked-list) |
+| [3483-unique-3-digit-even-numbers](https://github.com/misha366/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Math
 |  |
 | ------- |
@@ -229,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2928-distribute-candies-among-children-i](https://github.com/misha366/leetcode-solutions/tree/master/2928-distribute-candies-among-children-i) |
+| [3483-unique-3-digit-even-numbers](https://github.com/misha366/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [4035-maximum-valid-split-positions-i](https://github.com/misha366/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
 ## Heap (Priority Queue)
 |  |
