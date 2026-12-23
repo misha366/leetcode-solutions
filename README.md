@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1462-course-schedule-iv](https://github.com/misha366/leetcode-solutions/tree/master/1462-course-schedule-iv) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 ## Binary Tree
 |  |
@@ -252,4 +253,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/misha366/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1462-course-schedule-iv](https://github.com/misha366/leetcode-solutions/tree/master/1462-course-schedule-iv) |
+## Graph Theory
+|  |
+| ------- |
+| [1462-course-schedule-iv](https://github.com/misha366/leetcode-solutions/tree/master/1462-course-schedule-iv) |
+## Topological Sort
+|  |
+| ------- |
+| [1462-course-schedule-iv](https://github.com/misha366/leetcode-solutions/tree/master/1462-course-schedule-iv) |
 <!---LeetCode Topics End-->
