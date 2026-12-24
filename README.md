@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/misha366/leetcode-solutions/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [1929-concatenation-of-array](https://github.com/misha366/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/misha366/leetcode-solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/misha366/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/misha366/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2733-neither-minimum-nor-maximum](https://github.com/misha366/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0794-valid-tic-tac-toe-state](https://github.com/misha366/leetcode-solutions/tree/master/0794-valid-tic-tac-toe-state) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/misha366/leetcode-solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Two Pointers
 |  |
 | ------- |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/misha366/leetcode-solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/misha366/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/misha366/leetcode-solutions/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/misha366/leetcode-solutions/tree/master/3652-best-time-to-buy-and-sell-stock-using-strategy) |
