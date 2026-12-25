@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/misha366/leetcode-solutions/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [1929-concatenation-of-array](https://github.com/misha366/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/misha366/leetcode-solutions/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/misha366/leetcode-solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/misha366/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/misha366/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/misha366/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/misha366/leetcode-solutions/tree/master/0027-remove-element) |
 | [0969-pancake-sorting](https://github.com/misha366/leetcode-solutions/tree/master/0969-pancake-sorting) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/misha366/leetcode-solutions/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/misha366/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 ## Sliding Window
 |  |
@@ -211,11 +213,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/misha366/leetcode-solutions/tree/master/0406-queue-reconstruction-by-height) |
 | [0969-pancake-sorting](https://github.com/misha366/leetcode-solutions/tree/master/0969-pancake-sorting) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/misha366/leetcode-solutions/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2733-neither-minimum-nor-maximum](https://github.com/misha366/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
 ## Binary Search
 |  |
 | ------- |
 | [1954-minimum-garden-perimeter-to-collect-enough-apples](https://github.com/misha366/leetcode-solutions/tree/master/1954-minimum-garden-perimeter-to-collect-enough-apples) |
+| [2332-the-latest-time-to-catch-a-bus](https://github.com/misha366/leetcode-solutions/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [3453-separate-squares-i](https://github.com/misha366/leetcode-solutions/tree/master/3453-separate-squares-i) |
 | [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
 ## Prefix Sum
