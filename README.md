@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2364-count-number-of-bad-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2364-count-number-of-bad-pairs) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/misha366/leetcode-solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/misha366/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/misha366/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/misha366/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2733-neither-minimum-nor-maximum](https://github.com/misha366/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/misha366/leetcode-solutions/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/misha366/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/misha366/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/misha366/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/misha366/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Design
 |  |
 | ------- |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2462-total-cost-to-hire-k-workers](https://github.com/misha366/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/misha366/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Ordered Set
 |  |
 | ------- |
