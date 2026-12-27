@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/misha366/leetcode-solutions/tree/master/3652-best-time-to-buy-and-sell-stock-using-strategy) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
 | [3978-unique-middle-element](https://github.com/misha366/leetcode-solutions/tree/master/3978-unique-middle-element) |
+| [4015-weighted-sum-of-a-tree](https://github.com/misha366/leetcode-solutions/tree/master/4015-weighted-sum-of-a-tree) |
 | [4035-maximum-valid-split-positions-i](https://github.com/misha366/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
 ## Hash Table
 |  |
@@ -203,12 +204,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2236-root-equals-sum-of-children](https://github.com/misha366/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
+| [4015-weighted-sum-of-a-tree](https://github.com/misha366/leetcode-solutions/tree/master/4015-weighted-sum-of-a-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/misha366/leetcode-solutions/tree/master/0133-clone-graph) |
 | [1462-course-schedule-iv](https://github.com/misha366/leetcode-solutions/tree/master/1462-course-schedule-iv) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
+| [4015-weighted-sum-of-a-tree](https://github.com/misha366/leetcode-solutions/tree/master/4015-weighted-sum-of-a-tree) |
 ## Binary Tree
 |  |
 | ------- |
