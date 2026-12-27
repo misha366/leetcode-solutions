@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/misha366/leetcode-solutions/tree/master/0001-two-sum) |
+| [0133-clone-graph](https://github.com/misha366/leetcode-solutions/tree/master/0133-clone-graph) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/misha366/leetcode-solutions/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/misha366/leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2364-count-number-of-bad-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2364-count-number-of-bad-pairs) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/misha366/leetcode-solutions/tree/master/0133-clone-graph) |
 | [1462-course-schedule-iv](https://github.com/misha366/leetcode-solutions/tree/master/1462-course-schedule-iv) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 ## Binary Tree
@@ -277,10 +279,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/misha366/leetcode-solutions/tree/master/0133-clone-graph) |
 | [1462-course-schedule-iv](https://github.com/misha366/leetcode-solutions/tree/master/1462-course-schedule-iv) |
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/misha366/leetcode-solutions/tree/master/0133-clone-graph) |
 | [1462-course-schedule-iv](https://github.com/misha366/leetcode-solutions/tree/master/1462-course-schedule-iv) |
 ## Topological Sort
 |  |
