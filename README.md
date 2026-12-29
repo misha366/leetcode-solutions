@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/misha366/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0621-task-scheduler](https://github.com/misha366/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/misha366/leetcode-solutions/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/misha366/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/misha366/leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2364-count-number-of-bad-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2364-count-number-of-bad-pairs) |
 | [2384-largest-palindromic-number](https://github.com/misha366/leetcode-solutions/tree/master/2384-largest-palindromic-number) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/misha366/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/misha366/leetcode-solutions/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/misha366/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/misha366/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/misha366/leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2384-largest-palindromic-number](https://github.com/misha366/leetcode-solutions/tree/master/2384-largest-palindromic-number) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/misha366/leetcode-solutions/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
