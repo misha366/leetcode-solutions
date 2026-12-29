@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2558-take-gifts-from-the-richest-pile](https://github.com/misha366/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/misha366/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2733-neither-minimum-nor-maximum](https://github.com/misha366/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
+| [2771-longest-non-decreasing-subarray-from-two-arrays](https://github.com/misha366/leetcode-solutions/tree/master/2771-longest-non-decreasing-subarray-from-two-arrays) |
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/misha366/leetcode-solutions/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/misha366/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3453-separate-squares-i](https://github.com/misha366/leetcode-solutions/tree/master/3453-separate-squares-i) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/misha366/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/misha366/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/misha366/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2771-longest-non-decreasing-subarray-from-two-arrays](https://github.com/misha366/leetcode-solutions/tree/master/2771-longest-non-decreasing-subarray-from-two-arrays) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
 ## Memoization
 |  |
