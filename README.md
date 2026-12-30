@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2558-take-gifts-from-the-richest-pile](https://github.com/misha366/leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/misha366/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2733-neither-minimum-nor-maximum](https://github.com/misha366/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
+| [2748-number-of-beautiful-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2748-number-of-beautiful-pairs) |
 | [2771-longest-non-decreasing-subarray-from-two-arrays](https://github.com/misha366/leetcode-solutions/tree/master/2771-longest-non-decreasing-subarray-from-two-arrays) |
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/misha366/leetcode-solutions/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/misha366/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/misha366/leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2364-count-number-of-bad-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2364-count-number-of-bad-pairs) |
 | [2384-largest-palindromic-number](https://github.com/misha366/leetcode-solutions/tree/master/2384-largest-palindromic-number) |
+| [2748-number-of-beautiful-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2748-number-of-beautiful-pairs) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/misha366/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/misha366/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2180-count-integers-with-even-digit-sum](https://github.com/misha366/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2364-count-number-of-bad-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2364-count-number-of-bad-pairs) |
 | [2652-sum-multiples](https://github.com/misha366/leetcode-solutions/tree/master/2652-sum-multiples) |
+| [2748-number-of-beautiful-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2748-number-of-beautiful-pairs) |
 | [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/misha366/leetcode-solutions/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
 | [2928-distribute-candies-among-children-i](https://github.com/misha366/leetcode-solutions/tree/master/2928-distribute-candies-among-children-i) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/misha366/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [2748-number-of-beautiful-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2748-number-of-beautiful-pairs) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/misha366/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [4035-maximum-valid-split-positions-i](https://github.com/misha366/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
 | [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/misha366/leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
@@ -208,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/misha366/leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2364-count-number-of-bad-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2364-count-number-of-bad-pairs) |
 | [2384-largest-palindromic-number](https://github.com/misha366/leetcode-solutions/tree/master/2384-largest-palindromic-number) |
+| [2748-number-of-beautiful-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2748-number-of-beautiful-pairs) |
 | [3978-unique-middle-element](https://github.com/misha366/leetcode-solutions/tree/master/3978-unique-middle-element) |
 ## Tree
 |  |
