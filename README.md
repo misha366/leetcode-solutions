@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2384-largest-palindromic-number](https://github.com/misha366/leetcode-solutions/tree/master/2384-largest-palindromic-number) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/misha366/leetcode-solutions/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/misha366/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
+| [3707-equal-score-substrings](https://github.com/misha366/leetcode-solutions/tree/master/3707-equal-score-substrings) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
 ## Doubly-Linked List
 |  |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2559-count-vowel-strings-in-ranges](https://github.com/misha366/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/misha366/leetcode-solutions/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/misha366/leetcode-solutions/tree/master/3652-best-time-to-buy-and-sell-stock-using-strategy) |
+| [3707-equal-score-substrings](https://github.com/misha366/leetcode-solutions/tree/master/3707-equal-score-substrings) |
 ## Binary Indexed Tree
 |  |
 | ------- |
