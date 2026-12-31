@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0969-pancake-sorting](https://github.com/misha366/leetcode-solutions/tree/master/0969-pancake-sorting) |
 | [1053-previous-permutation-with-one-swap](https://github.com/misha366/leetcode-solutions/tree/master/1053-previous-permutation-with-one-swap) |
 | [2384-largest-palindromic-number](https://github.com/misha366/leetcode-solutions/tree/master/2384-largest-palindromic-number) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/misha366/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [2834-find-the-minimum-possible-sum-of-a-beautiful-array](https://github.com/misha366/leetcode-solutions/tree/master/2834-find-the-minimum-possible-sum-of-a-beautiful-array) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
 | [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/misha366/leetcode-solutions/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/misha366/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/misha366/leetcode-solutions/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/misha366/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/misha366/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 ## Sliding Window
 |  |
 | ------- |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2384-largest-palindromic-number](https://github.com/misha366/leetcode-solutions/tree/master/2384-largest-palindromic-number) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/misha366/leetcode-solutions/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/misha366/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/misha366/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3707-equal-score-substrings](https://github.com/misha366/leetcode-solutions/tree/master/3707-equal-score-substrings) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
 ## Doubly-Linked List
