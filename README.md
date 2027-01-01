@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/misha366/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/misha366/leetcode-solutions/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [1929-concatenation-of-array](https://github.com/misha366/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [1937-maximum-number-of-points-with-cost](https://github.com/misha366/leetcode-solutions/tree/master/1937-maximum-number-of-points-with-cost) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/misha366/leetcode-solutions/tree/master/2070-most-beautiful-item-for-each-query) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/misha366/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/misha366/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/misha366/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/misha366/leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1937-maximum-number-of-points-with-cost](https://github.com/misha366/leetcode-solutions/tree/master/1937-maximum-number-of-points-with-cost) |
 | [2771-longest-non-decreasing-subarray-from-two-arrays](https://github.com/misha366/leetcode-solutions/tree/master/2771-longest-non-decreasing-subarray-from-two-arrays) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/misha366/leetcode-solutions/tree/master/3952-maximum-total-value-of-covered-indices) |
 ## Memoization
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0794-valid-tic-tac-toe-state](https://github.com/misha366/leetcode-solutions/tree/master/0794-valid-tic-tac-toe-state) |
+| [1937-maximum-number-of-points-with-cost](https://github.com/misha366/leetcode-solutions/tree/master/1937-maximum-number-of-points-with-cost) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/misha366/leetcode-solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Two Pointers
 |  |
