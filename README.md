@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1937-maximum-number-of-points-with-cost](https://github.com/misha366/leetcode-solutions/tree/master/1937-maximum-number-of-points-with-cost) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/misha366/leetcode-solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/misha366/leetcode-solutions/tree/master/2070-most-beautiful-item-for-each-query) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/misha366/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/misha366/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/misha366/leetcode-solutions/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2364-count-number-of-bad-pairs](https://github.com/misha366/leetcode-solutions/tree/master/2364-count-number-of-bad-pairs) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/misha366/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/misha366/leetcode-solutions/tree/master/0027-remove-element) |
 | [0969-pancake-sorting](https://github.com/misha366/leetcode-solutions/tree/master/0969-pancake-sorting) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/misha366/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/misha366/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/misha366/leetcode-solutions/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/misha366/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/misha366/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/misha366/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/misha366/leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/misha366/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2384-largest-palindromic-number](https://github.com/misha366/leetcode-solutions/tree/master/2384-largest-palindromic-number) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/misha366/leetcode-solutions/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/misha366/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
