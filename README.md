@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/misha366/leetcode-solutions/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/misha366/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/misha366/leetcode-solutions/tree/master/2697-lexicographically-smallest-palindrome) |
+| [3722-lexicographically-smallest-string-after-reverse](https://github.com/misha366/leetcode-solutions/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 ## Sliding Window
 |  |
 | ------- |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/misha366/leetcode-solutions/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [3453-separate-squares-i](https://github.com/misha366/leetcode-solutions/tree/master/3453-separate-squares-i) |
 | [3508-implement-router](https://github.com/misha366/leetcode-solutions/tree/master/3508-implement-router) |
+| [3722-lexicographically-smallest-string-after-reverse](https://github.com/misha366/leetcode-solutions/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2928-distribute-candies-among-children-i](https://github.com/misha366/leetcode-solutions/tree/master/2928-distribute-candies-among-children-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/misha366/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3722-lexicographically-smallest-string-after-reverse](https://github.com/misha366/leetcode-solutions/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 | [4035-maximum-valid-split-positions-i](https://github.com/misha366/leetcode-solutions/tree/master/4035-maximum-valid-split-positions-i) |
 ## Heap (Priority Queue)
 |  |
